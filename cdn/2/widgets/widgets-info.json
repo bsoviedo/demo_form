@@ -1,0 +1,545 @@
+[
+  {
+    "name": "enel_demo",
+    "manifest": {
+      "name": "enel_demo",
+      "label": "Enel Demo",
+      "type": "widget",
+      "version": "1.14.0",
+      "exbVersion": "1.14.0",
+      "author": "Esri R&D Center Beijing",
+      "description": "This is a barebones, simple widget. It includes an example of how to use the config file, and it includes a placeholder SVG icon. It intentionally does not include the following so you can use this to start from scratch: i18n translations, a Settings panel, unit tests. See the documentation for more information on how to implement these features.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/enel_demo/",
+    "icon": "widgets/enel_demo/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "REF001_reporteComparativa_volúmenes_2_vigencias",
+    "manifest": {
+      "name": "REF001_reporteComparativa_volúmenes_2_vigencias",
+      "label": "R001 Comparación volúmenes Dos(2) vigencias",
+      "type": "widget",
+      "version": "1.14.0",
+      "exbVersion": "1.14.0",
+      "author": "Esri R&D Center Beijing",
+      "description": "This is a barebones, simple widget. It includes an example of how to use the config file, and it includes a placeholder SVG icon. It intentionally does not include the following so you can use this to start from scratch: i18n translations, a Settings panel, unit tests. See the documentation for more information on how to implement these features.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/REF001_reporteComparativa_volúmenes_2_vigencias/",
+    "icon": "widgets/REF001_reporteComparativa_volúmenes_2_vigencias/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "REF003_reporteCantidadClientes_2_vigencias",
+    "manifest": {
+      "name": "REF003_reporteCantidadClientes_2_vigencias",
+      "label": "REF003 Reporte Cantidad de clientes según facturación en 2 vigencias",
+      "type": "widget",
+      "version": "1.14.0",
+      "exbVersion": "1.14.0",
+      "author": "Esri R&D Center Beijing",
+      "description": "This is a barebones, simple widget. It includes an example of how to use the config file, and it includes a placeholder SVG icon. It intentionally does not include the following so you can use this to start from scratch: i18n translations, a Settings panel, unit tests. See the documentation for more information on how to implement these features.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/REF003_reporteCantidadClientes_2_vigencias/",
+    "icon": "widgets/REF003_reporteCantidadClientes_2_vigencias/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "REF004_ReportesDeteccionAnomalias",
+    "manifest": {
+      "name": "REF004_ReportesDeteccionAnomalias",
+      "label": "REF004 Reportes Detección de anomalías en la toma de lectura",
+      "type": "widget",
+      "version": "1.14.0",
+      "exbVersion": "1.14.0",
+      "author": "Esri R&D Center Beijing",
+      "description": "This is a barebones, simple widget. It includes an example of how to use the config file, and it includes a placeholder SVG icon. It intentionally does not include the following so you can use this to start from scratch: i18n translations, a Settings panel, unit tests. See the documentation for more information on how to implement these features.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/REF004_ReportesDeteccionAnomalias/",
+    "icon": "widgets/REF004_ReportesDeteccionAnomalias/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "REF005_ReporteCarteraEnMoraYCortados",
+    "manifest": {
+      "name": "REF005_ReporteCarteraEnMoraYCortados",
+      "label": "REF005 Reporte Cartera en Mora y Cortados",
+      "type": "widget",
+      "version": "1.14.0",
+      "exbVersion": "1.14.0",
+      "author": "TGP Development Team",
+      "description": "Widget para generar reportes de clientes con cartera en mora (≥60 días) y suspendidos. Incluye filtros avanzados por antigüedad de deuda, estado de conexión, convenios de pago y calcula automáticamente el saldo a 30 días.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/REF005_ReporteCarteraEnMoraYCortados/",
+    "icon": "widgets/REF005_ReporteCarteraEnMoraYCortados/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "REF006ReportesCambioMedidores",
+    "manifest": {
+      "name": "REF006ReportesCambioMedidores",
+      "label": "REF006 Reportes Cambio Medidores Y Nuevas Conexiones",
+      "type": "widget",
+      "version": "1.14.0",
+      "exbVersion": "1.14.0",
+      "author": "TGP Development Team",
+      "description": "Widget para generar reportes de clientes con cartera en mora (≥60 días) y suspendidos. Incluye filtros avanzados por antigüedad de deuda, estado de conexión, convenios de pago y calcula automáticamente el saldo a 30 días.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/REF006ReportesCambioMedidores/",
+    "icon": "widgets/REF006ReportesCambioMedidores/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "REF007ReportesConsumosAtipicos",
+    "manifest": {
+      "name": "REF007ReportesConsumosAtipicos",
+      "label": "REF007 Reportes Consumos Atípicos",
+      "type": "widget",
+      "version": "1.14.0",
+      "exbVersion": "1.14.0",
+      "author": "TGP Development Team",
+      "description": "Widget para generar reportes de clientes con cartera en mora (≥60 días) y suspendidos. Incluye filtros avanzados por antigüedad de deuda, estado de conexión, convenios de pago y calcula automáticamente el saldo a 30 días.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/REF007ReportesConsumosAtipicos/",
+    "icon": "widgets/REF007ReportesConsumosAtipicos/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "REF008ReportesEstadisticasDeMicromedidores",
+    "manifest": {
+      "name": "REF008ReportesEstadisticasDeMicromedidores",
+      "label": "REF008 Histórico de Micromedidores",
+      "type": "widget",
+      "version": "1.14.0",
+      "exbVersion": "1.14.0",
+      "author": "TGP Development Team",
+      "description": "Widget para generar histórico (búsqueda general) del parque de micromedidores y listado de micromedidores a cambiar por estado u obsolescencia. Incluye filtros por estado del medidor, rango de fechas de instalación, marca, modelo, diámetro, material y número de serie.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/REF008ReportesEstadisticasDeMicromedidores/",
+    "icon": "widgets/REF008ReportesEstadisticasDeMicromedidores/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "REF009_DañosMedidoresYAcometidas",
+    "manifest": {
+      "name": "REF009_DañosMedidoresYAcometidas",
+      "label": "REF009 Daños Medidores y Acometidas",
+      "type": "widget",
+      "version": "1.14.0",
+      "exbVersion": "1.14.0",
+      "author": "TGP Development Team",
+      "description": "Widget para generar histórico (búsqueda general) del parque de micromedidores y listado de micromedidores a cambiar por estado u obsolescencia. Incluye filtros por estado del medidor, rango de fechas de instalación, marca, modelo, diámetro, material y número de serie.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/REF009_DañosMedidoresYAcometidas/",
+    "icon": "widgets/REF009_DañosMedidoresYAcometidas/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "simple",
+    "manifest": {
+      "name": "simple",
+      "label": "Simple",
+      "type": "widget",
+      "version": "1.14.0",
+      "exbVersion": "1.14.0",
+      "author": "Esri R&D Center Beijing",
+      "description": "This is a barebones, simple widget. It includes an example of how to use the config file, and it includes a placeholder SVG icon. It intentionally does not include the following so you can use this to start from scratch: i18n translations, a Settings panel, unit tests. See the documentation for more information on how to implement these features.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/simple/",
+    "icon": "widgets/simple/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "TGP_07_1_SalaControlFilterDate",
+    "manifest": {
+      "name": "TGP_07_1_SalaControlFilterDate",
+      "label": "Filtro por fecha",
+      "type": "widget",
+      "version": "1.14.0",
+      "exbVersion": "1.14.0",
+      "author": "Esri R&D Center Beijing",
+      "description": "This is a barebones, simple widget. It includes an example of how to use the config file, and it includes a placeholder SVG icon. It intentionally does not include the following so you can use this to start from scratch: i18n translations, a Settings panel, unit tests. See the documentation for more information on how to implement these features.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/TGP_07_1_SalaControlFilterDate/",
+    "icon": "widgets/TGP_07_1_SalaControlFilterDate/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "TGP_07_2_SalaControlFilterCriticity",
+    "manifest": {
+      "name": "TGP_07_2_SalaControlFilterCriticity",
+      "label": "Filtro por Criticidad",
+      "type": "widget",
+      "version": "1.14.0",
+      "exbVersion": "1.14.0",
+      "author": "Esri R&D Center Beijing",
+      "description": "This is a barebones, simple widget. It includes an example of how to use the config file, and it includes a placeholder SVG icon. It intentionally does not include the following so you can use this to start from scratch: i18n translations, a Settings panel, unit tests. See the documentation for more information on how to implement these features.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/TGP_07_2_SalaControlFilterCriticity/",
+    "icon": "widgets/TGP_07_2_SalaControlFilterCriticity/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "TGP_07_3_SalaControlFilterEventType",
+    "manifest": {
+      "name": "TGP_07_3_SalaControlFilterEventType",
+      "label": "Filtro por Tipo de Evento",
+      "type": "widget",
+      "version": "1.14.0",
+      "exbVersion": "1.14.0",
+      "author": "Esri R&D Center Beijing",
+      "description": "This is a barebones, simple widget. It includes an example of how to use the config file, and it includes a placeholder SVG icon. It intentionally does not include the following so you can use this to start from scratch: i18n translations, a Settings panel, unit tests. See the documentation for more information on how to implement these features.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/TGP_07_3_SalaControlFilterEventType/",
+    "icon": "widgets/TGP_07_3_SalaControlFilterEventType/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "TGP_07_4_FilteredFeatureTable",
+    "manifest": {
+      "name": "TGP_07_4_FilteredFeatureTable",
+      "label": "Tabla de Eventos Filtrados",
+      "type": "widget",
+      "version": "1.14.0",
+      "exbVersion": "1.14.0",
+      "author": "TGP",
+      "description": "Tabla personalizada que muestra eventos filtrados sincronizada con el widget TGP_07",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {
+        "supportMapWidget": true,
+        "hasUIAction": true,
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 600
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/TGP_07_4_FilteredFeatureTable/",
+    "icon": "widgets/TGP_07_4_FilteredFeatureTable/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "TGP_07_SalaControlShowData",
+    "manifest": {
+      "name": "TGP_07_SalaControlShowData",
+      "label": "Información Visor de Eventos",
+      "type": "widget",
+      "version": "1.14.0",
+      "exbVersion": "1.14.0",
+      "author": "Esri R&D Center Beijing",
+      "description": "This is a barebones, simple widget. It includes an example of how to use the config file, and it includes a placeholder SVG icon. It intentionally does not include the following so you can use this to start from scratch: i18n translations, a Settings panel, unit tests. See the documentation for more information on how to implement these features.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/TGP_07_SalaControlShowData/",
+    "icon": "widgets/TGP_07_SalaControlShowData/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "TGP_24_PIMS",
+    "manifest": {
+      "name": "TGP_24_PIMS",
+      "label": "PIMS",
+      "type": "widget",
+      "version": "1.14.0",
+      "exbVersion": "1.14.0",
+      "author": "Esri R&D Center Beijing",
+      "description": "This is a barebones, simple widget. It includes an example of how to use the config file, and it includes a placeholder SVG icon. It intentionally does not include the following so you can use this to start from scratch: i18n translations, a Settings panel, unit tests. See the documentation for more information on how to implement these features.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {
+        "hasEmbeddedLayout": true,
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/TGP_24_PIMS/",
+    "icon": "widgets/TGP_24_PIMS/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "TGP_GenerarReporte",
+    "manifest": {
+      "name": "TGP_GenerarReporte",
+      "label": "Generar Reporte",
+      "type": "widget",
+      "version": "1.14.0",
+      "exbVersion": "1.14.0",
+      "author": "Esri R&D Center Beijing",
+      "description": "This is a barebones, simple widget. It includes an example of how to use the config file, and it includes a placeholder SVG icon. It intentionally does not include the following so you can use this to start from scratch: i18n translations, a Settings panel, unit tests. See the documentation for more information on how to implement these features.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/TGP_GenerarReporte/",
+    "icon": "widgets/TGP_GenerarReporte/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "TGP_ProteccionCatodica",
+    "manifest": {
+      "name": "TGP_ProteccionCatodica",
+      "label": "Protección Catódica",
+      "type": "widget",
+      "version": "1.14.0",
+      "exbVersion": "1.14.0",
+      "author": "Esri R&D Center Beijing",
+      "description": "This is a barebones, simple widget. It includes an example of how to use the config file, and it includes a placeholder SVG icon. It intentionally does not include the following so you can use this to start from scratch: i18n translations, a Settings panel, unit tests. See the documentation for more information on how to implement these features.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/TGP_ProteccionCatodica/",
+    "icon": "widgets/TGP_ProteccionCatodica/icon.svg",
+    "order": 700,
+    "group": 7
+  }
+]
